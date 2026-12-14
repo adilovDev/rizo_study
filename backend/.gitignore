@@ -12,7 +12,7 @@ jspm_packages/
 *.key
 
 
-package.json
+# package.json
 package-lock.json
 jsconfig.json
 
@@ -20,6 +20,7 @@ jsconfig.json
 dist/
 build/
 out/
+src/uploads
 .next/
 .nuxt/
 .cache/
